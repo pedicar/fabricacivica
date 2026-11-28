@@ -8,7 +8,7 @@ QUI = os.path.dirname(os.path.abspath(__file__))
 F = lambda n, s: ImageFont.truetype(os.path.join(QUI, 'font', n), s)
 G = json.load(open(os.path.join(QUI, 'terreni.json')))
 BOUNDS = (-1500, 6200, -3700, 2300)   # x min/max, z min/max (dove stanno i terreni)
-COLORI = {'caprarola': '#d8432a', 'fabrica': '#2f7fd1', 'carbognano': '#2e9e5b', 'ronciglione': '#e0a21b', 'canepina': '#8e44ad', 'vallerano': '#16a085', 'soriano': '#c0392b', 'civita-castellana': '#7f8c8d', 'viterbo': '#f39c12', 'nepi': '#1abc9c', 'vignanello': '#9b59b6', 'corchiano': '#e67e22', 'sutri': '#3498db', 'vetralla': '#27ae60', 'bassano-romano': '#d35400', 'gallese': '#2c3e50', 'fuori': '#95a5a6'}
+COLORI = {'caprarola': '#d8432a', 'fabrica': '#2f7fd1', 'carbognano': '#2e9e5b', 'ronciglione': '#e0a21b', 'canepina': '#8e44ad', 'vallerano': '#16a085', 'soriano': '#c0392b', 'civita-castellana': '#7f8c8d', 'viterbo': '#f39c12', 'nepi': '#1abc9c', 'vignanello': '#9b59b6', 'corchiano': '#e67e22', 'sutri': '#3498db', 'vetralla': '#ec5fa3', 'bassano-romano': '#d35400', 'gallese': '#2c3e50', 'fuori': '#95a5a6'}
 def colore(p):
     if not p: return (70, 74, 70)
     if p in COLORI: h = COLORI[p].lstrip('#'); return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
