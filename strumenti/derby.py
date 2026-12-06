@@ -28,7 +28,10 @@ STOCCATE = {
  'vetralla': ["Vetralla c'ha l'olio. A classifica, secca.", "Vetrallesi, 'na partita costa meno de 'n litro d'olio."],
  'vejano': ["Vejano c'ha o castello. E 'n giocatore solo. Che fa tutto da solo.", "Vejanesi, uno de voi sta a tenè su o paese. Dateje 'na mano."],
 }
-def stoccata(paese, n): L = STOCCATE.get(paese) or [f"{n} sta in classifica. Pe' mo'."]; return L[dt.date.today().toordinal() % len(L)]
+def stoccata(paese, n, primo=True):
+    L = STOCCATE.get(paese) or [f"{n} sta in classifica. Pe' mo'."]
+    if not primo: L = [s for s in L if 'è prima' not in s] or L   # «è prima» solo se o paese è davvero primo
+    return L[dt.date.today().toordinal() % len(L)]
 
 def scegli(d, giorno):
     """Alterna: giorni dispari → il comune che insegue (fa punti ma non è primo); giorni pari → un rivale che dorme."""
@@ -57,7 +60,7 @@ def gent(nome):
 
 def testi(tipo, r, primo):
     nome = r['nome']; pid = r.get('paese') or ID.get(nome, '')
-    g = stoccata(pid, nome)
+    g = stoccata(pid, nome, primo=not primo or primo.get('nome') == nome)
     if tipo == 'insegue' and primo:
         diff = primo['punti'] - r['punti']; persone = max(1, -(-diff // PUNTI_A_TESTA))
         titolo = f"{nome.upper()} {r['punti']} · {primo['nome'].upper()} {primo['punti']}"
