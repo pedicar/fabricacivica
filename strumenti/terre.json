@@ -1,17 +1,17 @@
 {
  "t:podere": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 1800,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 2700,
    "giocatori": 1
   }
  ],
  "t:g-lago-13": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -108,6 +108,22 @@
    "nome": "Carbognano",
    "paese": "carbognano",
    "punti": 350,
+   "giocatori": 1
+  }
+ ],
+ "t:g-viterbo-5": [
+  {
+   "nome": "Marta",
+   "paese": "marta",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-viterbo-7": [
+  {
+   "nome": "Marta",
+   "paese": "marta",
+   "punti": 150,
    "giocatori": 1
   }
  ],
@@ -425,33 +441,65 @@
  ],
  "t:g-viterbo-10": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
+   "giocatori": 1
+  }
+ ],
+ "t:g-viterbo-11": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-viterbo-12": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
    "punti": 150,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-13": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
+   "giocatori": 1
+  }
+ ],
+ "t:g-viterbo-14": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-viterbo-15": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
    "punti": 150,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-16": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-17": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -473,49 +521,97 @@
  ],
  "t:g-caprarola-1": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-2": [
   {
-   "nome": "Viterbo",
-   "paese": "viterbo",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-3": [
   {
-   "nome": "Vasanello",
-   "paese": "vasanello",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-6": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-8": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-9": [
   {
-   "nome": "Vasanello",
-   "paese": "vasanello",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-13": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-21": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-22": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-23": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-24": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-25": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
    "giocatori": 1
   }
  ],
@@ -529,25 +625,33 @@
  ],
  "t:g-caprarola-27": [
   {
-   "nome": "Graffignano",
-   "paese": "graffignano",
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-36": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
    "punti": 150,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-39": [
   {
-   "nome": "Viterbo",
-   "paese": "viterbo",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-40": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -561,49 +665,49 @@
  ],
  "t:g-carbognano-3": [
   {
-   "nome": "Graffignano",
-   "paese": "graffignano",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-4": [
   {
-   "nome": "Graffignano",
-   "paese": "graffignano",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-5": [
   {
-   "nome": "Graffignano",
-   "paese": "graffignano",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-6": [
   {
-   "nome": "Graffignano",
-   "paese": "graffignano",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-7": [
   {
-   "nome": "Vasanello",
-   "paese": "vasanello",
-   "punti": 350,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-8": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 350,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -617,9 +721,9 @@
  ],
  "t:g-pantanacce-5": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -633,17 +737,17 @@
  ],
  "t:g-carbognano-12": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 800,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-13": [
   {
-   "nome": "Graffignano",
-   "paese": "graffignano",
-   "punti": 150,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -663,10 +767,26 @@
    "giocatori": 1
   }
  ],
+ "t:g-pantanacce-12": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-pantanacce-20": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 230,
+   "giocatori": 1
+  }
+ ],
+ "t:g-pantanacce-24": [
+  {
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
    "punti": 150,
    "giocatori": 1
   }
@@ -697,9 +817,9 @@
  ],
  "t:noccioleto-vicino": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -721,17 +841,17 @@
  ],
  "t:castagneto-caprarola": [
   {
-   "nome": "Vasanello",
-   "paese": "vasanello",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:noccioleto-caprarola": [
   {
-   "nome": "Vasanello",
-   "paese": "vasanello",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -753,9 +873,9 @@
  ],
  "t:noccioleto-strada-bianca": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ]

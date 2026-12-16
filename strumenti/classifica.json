@@ -2,14 +2,14 @@
  "righe": [
   {
    "nome": "Carbognano",
-   "oggi": 210,
+   "oggi": 0,
    "paese": "carbognano",
    "punti": 4039,
    "giocatori": 49
   },
   {
    "nome": "Fabrica di Roma",
-   "oggi": 23,
+   "oggi": 0,
    "paese": "fabrica",
    "punti": 2468,
    "giocatori": 64
@@ -44,14 +44,14 @@
   },
   {
    "nome": "Vallerano",
-   "oggi": 0,
+   "oggi": 10,
    "paese": "vallerano",
-   "punti": 481,
-   "giocatori": 19
+   "punti": 491,
+   "giocatori": 20
   },
   {
    "nome": "Viterbo",
-   "oggi": 1,
+   "oggi": 0,
    "paese": "viterbo",
    "punti": 432,
    "giocatori": 18
@@ -68,6 +68,13 @@
    "oggi": 0,
    "paese": "vetralla",
    "punti": 334,
+   "giocatori": 12
+  },
+  {
+   "nome": "Soriano nel Cimino",
+   "oggi": 70,
+   "paese": "soriano",
+   "punti": 260,
    "giocatori": 12
   },
   {
@@ -92,13 +99,6 @@
    "giocatori": 9
   },
   {
-   "nome": "Soriano nel Cimino",
-   "oggi": 115,
-   "paese": "soriano",
-   "punti": 190,
-   "giocatori": 11
-  },
-  {
    "nome": "Fuori Tuscia (ma col cuore qui)",
    "oggi": 0,
    "paese": "fuori",
@@ -114,7 +114,7 @@
   },
   {
    "nome": "Vasanello",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "vasanello",
    "punti": 120,
    "giocatori": 2
@@ -131,6 +131,13 @@
    "oggi": 0,
    "paese": "montefiascone",
    "punti": 91,
+   "giocatori": 3
+  },
+  {
+   "nome": "Marta",
+   "oggi": 84,
+   "paese": "marta",
+   "punti": 84,
    "giocatori": 3
   },
   {
@@ -181,16 +188,25 @@
    "paese": "farnese",
    "punti": 7,
    "giocatori": 1
+  },
+  {
+   "nome": "Valentano",
+   "oggi": 2,
+   "paese": "valentano",
+   "punti": 2,
+   "giocatori": 1
   }
  ],
- "giorno": "2026-12-15",
+ "giorno": "2026-12-16",
  "nocchia": null,
  "silenti": [
+  "Carbognano",
+  "Fabrica di Roma",
   "Ronciglione",
+  "Viterbo",
   "Caprarola",
   "Civita Castellana",
   "Canepina",
-  "Vallerano",
   "Nepi",
   "Vetralla",
   "Vignanello",
@@ -198,14 +214,15 @@
   "Bassano Romano",
   "Fuori Tuscia (ma col cuore qui)",
   "Gallese",
-  "Graffignano",
-  "Capranica",
-  "Farnese",
-  "Barbarano Romano",
-  "Montefiascone",
   "Monterosi",
+  "Montefiascone",
   "Oriolo Romano",
-  "Vejano"
+  "Graffignano",
+  "Vasanello",
+  "Vejano",
+  "Barbarano Romano",
+  "Farnese",
+  "Capranica"
  ],
- "precedente": "2026-12-14"
+ "precedente": "2026-12-15"
 }
