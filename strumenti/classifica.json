@@ -2,9 +2,9 @@
  "righe": [
   {
    "nome": "Carbognano",
-   "oggi": 0,
+   "oggi": 30,
    "paese": "carbognano",
-   "punti": 4039,
+   "punti": 4069,
    "giocatori": 49
   },
   {
@@ -20,6 +20,13 @@
    "paese": "caprarola",
    "punti": 917,
    "giocatori": 28
+  },
+  {
+   "nome": "Soriano nel Cimino",
+   "oggi": 476,
+   "paese": "soriano",
+   "punti": 736,
+   "giocatori": 12
   },
   {
    "nome": "Canepina",
@@ -44,7 +51,7 @@
   },
   {
    "nome": "Vallerano",
-   "oggi": 10,
+   "oggi": 0,
    "paese": "vallerano",
    "punti": 491,
    "giocatori": 20
@@ -57,24 +64,17 @@
    "giocatori": 18
   },
   {
+   "nome": "Vetralla",
+   "oggi": 30,
+   "paese": "vetralla",
+   "punti": 364,
+   "giocatori": 13
+  },
+  {
    "nome": "Civita Castellana",
    "oggi": 0,
    "paese": "civita-castellana",
    "punti": 340,
-   "giocatori": 12
-  },
-  {
-   "nome": "Vetralla",
-   "oggi": 0,
-   "paese": "vetralla",
-   "punti": 334,
-   "giocatori": 12
-  },
-  {
-   "nome": "Soriano nel Cimino",
-   "oggi": 70,
-   "paese": "soriano",
-   "punti": 260,
    "giocatori": 12
   },
   {
@@ -134,17 +134,17 @@
    "giocatori": 3
   },
   {
-   "nome": "Marta",
-   "oggi": 84,
-   "paese": "marta",
-   "punti": 84,
-   "giocatori": 3
+   "nome": "Capranica",
+   "oggi": 21,
+   "paese": "capranica",
+   "punti": 86,
+   "giocatori": 4
   },
   {
-   "nome": "Capranica",
+   "nome": "Marta",
    "oggi": 0,
-   "paese": "capranica",
-   "punti": 65,
+   "paese": "marta",
+   "punti": 84,
    "giocatori": 3
   },
   {
@@ -165,6 +165,13 @@
    "nome": "Oriolo Romano",
    "oggi": 0,
    "paese": "oriolo",
+   "punti": 30,
+   "giocatori": 1
+  },
+  {
+   "nome": "Orte",
+   "oggi": 30,
+   "paese": "orte",
    "punti": 30,
    "giocatori": 1
   },
@@ -191,16 +198,15 @@
   },
   {
    "nome": "Valentano",
-   "oggi": 2,
+   "oggi": 0,
    "paese": "valentano",
    "punti": 2,
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-16",
+ "giorno": "2026-12-17",
  "nocchia": null,
  "silenti": [
-  "Carbognano",
   "Fabrica di Roma",
   "Ronciglione",
   "Viterbo",
@@ -208,21 +214,21 @@
   "Civita Castellana",
   "Canepina",
   "Nepi",
-  "Vetralla",
+  "Vallerano",
   "Vignanello",
-  "Corchiano",
   "Bassano Romano",
+  "Corchiano",
   "Fuori Tuscia (ma col cuore qui)",
   "Gallese",
-  "Monterosi",
   "Montefiascone",
-  "Oriolo Romano",
-  "Graffignano",
-  "Vasanello",
-  "Vejano",
-  "Barbarano Romano",
   "Farnese",
-  "Capranica"
+  "Graffignano",
+  "Barbarano Romano",
+  "Monterosi",
+  "Oriolo Romano",
+  "Valentano",
+  "Vasanello",
+  "Vejano"
  ],
- "precedente": "2026-12-15"
+ "precedente": "2026-12-16"
 }
