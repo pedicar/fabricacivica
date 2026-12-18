@@ -4,7 +4,7 @@
    "nome": "Carbognano",
    "oggi": 30,
    "paese": "carbognano",
-   "punti": 4069,
+   "punti": 4099,
    "giocatori": 49
   },
   {
@@ -23,7 +23,7 @@
   },
   {
    "nome": "Soriano nel Cimino",
-   "oggi": 476,
+   "oggi": 0,
    "paese": "soriano",
    "punti": 736,
    "giocatori": 12
@@ -65,7 +65,7 @@
   },
   {
    "nome": "Vetralla",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "vetralla",
    "punti": 364,
    "giocatori": 13
@@ -135,7 +135,7 @@
   },
   {
    "nome": "Capranica",
-   "oggi": 21,
+   "oggi": 0,
    "paese": "capranica",
    "punti": 86,
    "giocatori": 4
@@ -170,7 +170,7 @@
   },
   {
    "nome": "Orte",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "orte",
    "punti": 30,
    "giocatori": 1
@@ -204,7 +204,7 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-17",
+ "giorno": "2026-12-18",
  "nocchia": null,
  "silenti": [
   "Fabrica di Roma",
@@ -212,23 +212,27 @@
   "Viterbo",
   "Caprarola",
   "Civita Castellana",
+  "Soriano nel Cimino",
   "Canepina",
-  "Nepi",
   "Vallerano",
+  "Nepi",
+  "Vetralla",
+  "Corchiano",
   "Vignanello",
   "Bassano Romano",
-  "Corchiano",
   "Fuori Tuscia (ma col cuore qui)",
   "Gallese",
-  "Montefiascone",
+  "Monterosi",
+  "Capranica",
   "Farnese",
   "Graffignano",
+  "Montefiascone",
   "Barbarano Romano",
-  "Monterosi",
   "Oriolo Romano",
+  "Orte",
   "Valentano",
   "Vasanello",
   "Vejano"
  ],
- "precedente": "2026-12-16"
+ "precedente": "2026-12-17"
 }

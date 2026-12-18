@@ -87,6 +87,14 @@
    "giocatori": 1
   }
  ],
+ "t:g-falerii-3": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-falerii-4": [
   {
    "nome": "Carbognano",
@@ -231,6 +239,14 @@
    "giocatori": 1
   }
  ],
+ "t:g-falerii-15": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-falerii-16": [
   {
    "nome": "Carbognano",
@@ -265,9 +281,9 @@
  ],
  "t:g-falerii-22": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -324,6 +340,14 @@
    "nome": "Carbognano",
    "paese": "carbognano",
    "punti": 530,
+   "giocatori": 1
+  }
+ ],
+ "t:g-falerii-30": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
    "giocatori": 1
   }
  ],
@@ -391,7 +415,47 @@
    "giocatori": 1
   }
  ],
+ "t:g-falerii-59": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-falerii-60": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-falerii-63": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-falerii-64": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-falerii-65": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-falerii-67": [
   {
    "nome": "Carbognano",
    "paese": "carbognano",
@@ -407,6 +471,14 @@
    "giocatori": 1
   }
  ],
+ "t:g-falerii-71": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-falerii-73": [
   {
    "nome": "Carbognano",
@@ -415,7 +487,23 @@
    "giocatori": 1
   }
  ],
+ "t:g-falerii-75": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-falerii-77": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-falerii-82": [
   {
    "nome": "Carbognano",
    "paese": "carbognano",
@@ -449,9 +537,9 @@
  ],
  "t:g-viterbo-11": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -529,89 +617,89 @@
  ],
  "t:g-caprarola-2": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-3": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-6": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-8": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-9": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-13": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-21": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-22": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-23": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-24": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-25": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -631,27 +719,75 @@
    "giocatori": 1
   }
  ],
+ "t:g-caprarola-28": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-29": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-30": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-34": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-35": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-caprarola-36": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-38": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
    "punti": 150,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-39": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-40": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -665,9 +801,9 @@
  ],
  "t:g-carbognano-3": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -681,9 +817,9 @@
  ],
  "t:g-carbognano-5": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
@@ -697,9 +833,9 @@
  ],
  "t:g-carbognano-7": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 1200,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1800,
    "giocatori": 1
   }
  ],
@@ -721,25 +857,25 @@
  ],
  "t:g-pantanacce-5": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-10": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-12": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 1200,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1800,
    "giocatori": 1
   }
  ],
@@ -761,9 +897,9 @@
  ],
  "t:g-pantanacce-11": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -775,19 +911,35 @@
    "giocatori": 1
   }
  ],
+ "t:g-pantanacce-18": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:g-pantanacce-20": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-24": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
+   "giocatori": 1
+  }
+ ],
+ "t:g-pantanacce-25": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
    "giocatori": 1
   }
  ],
@@ -801,25 +953,25 @@
  ],
  "t:g-pantanacce-28": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-30": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-32": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -833,9 +985,9 @@
  ],
  "t:g-pantanacce-35": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -881,9 +1033,9 @@
  ],
  "t:g-pantanacce-45": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -911,10 +1063,58 @@
    "giocatori": 1
   }
  ],
+ "t:g-ronciglione-2": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-ronciglione-3": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-ronciglione-4": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-ronciglione-5": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-ronciglione-6": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
  "t:noccioleto-lago": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
+   "giocatori": 1
+  }
+ ],
+ "t:g-ronciglione-13": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
    "punti": 150,
    "giocatori": 1
   }
@@ -937,9 +1137,9 @@
  ],
  "t:noccioleto-vicino": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
@@ -961,17 +1161,17 @@
  ],
  "t:castagneto-caprarola": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:noccioleto-caprarola": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
@@ -993,9 +1193,9 @@
  ],
  "t:noccioleto-strada-bianca": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ]
