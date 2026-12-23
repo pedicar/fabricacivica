@@ -9,9 +9,9 @@
  ],
  "t:g-lago-13": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 230,
+   "nome": "Caprarola",
+   "paese": "caprarola",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -89,9 +89,9 @@
  ],
  "t:g-falerii-3": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -113,9 +113,9 @@
  ],
  "t:g-falerii-6": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -201,17 +201,17 @@
  ],
  "t:g-viterbo-9": [
   {
-   "nome": "Viterbo",
-   "paese": "viterbo",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-10": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
@@ -265,9 +265,9 @@
  ],
  "t:g-falerii-10": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -289,9 +289,9 @@
  ],
  "t:g-falerii-13": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -337,9 +337,9 @@
  ],
  "t:g-falerii-19": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -353,9 +353,9 @@
  ],
  "t:g-falerii-21": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -385,9 +385,9 @@
  ],
  "t:g-falerii-25": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -401,17 +401,17 @@
  ],
  "t:g-falerii-27": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-falerii-28": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 230,
+   "nome": "Caprarola",
+   "paese": "caprarola",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -433,25 +433,25 @@
  ],
  "t:g-falerii-31": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-falerii-32": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-falerii-34": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -529,9 +529,9 @@
  ],
  "t:g-falerii-65": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -585,17 +585,17 @@
  ],
  "t:g-falerii-75": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-falerii-77": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -625,33 +625,33 @@
  ],
  "t:g-viterbo-10": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-11": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-12": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-13": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -659,7 +659,7 @@
   {
    "nome": "Carbognano",
    "paese": "carbognano",
-   "punti": 230,
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -667,31 +667,31 @@
   {
    "nome": "Carbognano",
    "paese": "carbognano",
-   "punti": 230,
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-16": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-17": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-18": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -705,9 +705,9 @@
  ],
  "t:g-caprarola-1": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -729,61 +729,29 @@
  ],
  "t:g-caprarola-6": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-8": [
   {
-   "nome": "Civita Castellana",
-   "paese": "civita-castellana",
-   "punti": 350,
+   "nome": "Caprarola",
+   "paese": "caprarola",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-9": [
   {
-   "nome": "Civita Castellana",
-   "paese": "civita-castellana",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-13": [
-  {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
-   "giocatori": 1
-  }
- ],
- "t:g-caprarola-21": [
-  {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
-   "giocatori": 1
-  }
- ],
- "t:g-caprarola-22": [
-  {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
-   "giocatori": 1
-  }
- ],
- "t:g-caprarola-23": [
-  {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
-   "giocatori": 1
-  }
- ],
- "t:g-caprarola-24": [
   {
    "nome": "Carbognano",
    "paese": "carbognano",
@@ -791,19 +759,51 @@
    "giocatori": 1
   }
  ],
+ "t:g-caprarola-21": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-22": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-23": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-24": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
+   "giocatori": 1
+  }
+ ],
  "t:g-caprarola-25": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-26": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 350,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -849,9 +849,9 @@
  ],
  "t:g-caprarola-35": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -865,9 +865,9 @@
  ],
  "t:g-caprarola-38": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -881,9 +881,9 @@
  ],
  "t:g-caprarola-40": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -921,41 +921,41 @@
  ],
  "t:g-carbognano-6": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 350,
+   "nome": "Caprarola",
+   "paese": "caprarola",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-7": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 350,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-8": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 800,
+   "nome": "Fabrica di Roma",
+   "paese": "fabrica",
+   "punti": 1800,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-9": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 350,
+   "nome": "Soriano nel Cimino",
+   "paese": "soriano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-5": [
   {
-   "nome": "Capranica",
-   "paese": "capranica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -977,41 +977,41 @@
  ],
  "t:g-carbognano-13": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-10": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-11": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-12": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-18": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -1025,97 +1025,97 @@
  ],
  "t:g-pantanacce-24": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-25": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-26": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-28": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-30": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-32": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-33": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-35": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-36": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-39": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-41": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-42": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -1129,33 +1129,33 @@
  ],
  "t:g-pantanacce-45": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-46": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-48": [
   {
-   "nome": "Vignanello",
-   "paese": "vignanello",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-pantanacce-49": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -1169,9 +1169,9 @@
  ],
  "t:g-ronciglione-3": [
   {
-   "nome": "Vetralla",
-   "paese": "vetralla",
-   "punti": 150,
+   "nome": "Caprarola",
+   "paese": "caprarola",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -1209,9 +1209,9 @@
  ],
  "t:noccioleto-lago": [
   {
-   "nome": "Caprarola",
-   "paese": "caprarola",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -1257,17 +1257,17 @@
  ],
  "t:noccioleto-falerii": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 530,
+   "nome": "Caprarola",
+   "paese": "caprarola",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:noccioleto-soratte": [
   {
-   "nome": "Canepina",
-   "paese": "canepina",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -1305,9 +1305,9 @@
  ],
  "t:noccioleto-strada-bianca": [
   {
-   "nome": "Carbognano",
-   "paese": "carbognano",
-   "punti": 530,
+   "nome": "Vasanello",
+   "paese": "vasanello",
+   "punti": 800,
    "giocatori": 1
   }
  ]
