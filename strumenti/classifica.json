@@ -9,10 +9,10 @@
   },
   {
    "nome": "Fabrica di Roma",
-   "oggi": 0,
+   "oggi": 60,
    "paese": "fabrica",
-   "punti": 2699,
-   "giocatori": 72
+   "punti": 2759,
+   "giocatori": 73
   },
   {
    "nome": "Caprarola",
@@ -23,9 +23,9 @@
   },
   {
    "nome": "Ronciglione",
-   "oggi": 18,
+   "oggi": 30,
    "paese": "ronciglione",
-   "punti": 1308,
+   "punti": 1338,
    "giocatori": 51
   },
   {
@@ -37,17 +37,17 @@
   },
   {
    "nome": "Vignanello",
-   "oggi": 0,
+   "oggi": 30,
    "paese": "vignanello",
-   "punti": 880,
-   "giocatori": 34
+   "punti": 910,
+   "giocatori": 35
   },
   {
    "nome": "Canepina",
-   "oggi": 0,
+   "oggi": 90,
    "paese": "canepina",
-   "punti": 817,
-   "giocatori": 27
+   "punti": 907,
+   "giocatori": 30
   },
   {
    "nome": "Viterbo",
@@ -65,10 +65,10 @@
   },
   {
    "nome": "Vetralla",
-   "oggi": 0,
+   "oggi": 8,
    "paese": "vetralla",
-   "punti": 499,
-   "giocatori": 17
+   "punti": 507,
+   "giocatori": 18
   },
   {
    "nome": "Civita Castellana",
@@ -79,7 +79,7 @@
   },
   {
    "nome": "Sutri",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "sutri",
    "punti": 343,
    "giocatori": 13
@@ -128,9 +128,9 @@
   },
   {
    "nome": "Vasanello",
-   "oggi": 0,
+   "oggi": 19,
    "paese": "vasanello",
-   "punti": 150,
+   "punti": 169,
    "giocatori": 3
   },
   {
@@ -183,6 +183,13 @@
    "giocatori": 1
   },
   {
+   "nome": "San Lorenzo Nuovo",
+   "oggi": 58,
+   "paese": "san-lorenzo-nuovo",
+   "punti": 58,
+   "giocatori": 2
+  },
+  {
    "nome": "Vejano",
    "oggi": 0,
    "paese": "vejano",
@@ -197,6 +204,13 @@
    "giocatori": 1
   },
   {
+   "nome": "Latera",
+   "oggi": 30,
+   "paese": "latera",
+   "punti": 30,
+   "giocatori": 1
+  },
+  {
    "nome": "Monterosi",
    "oggi": 0,
    "paese": "monterosi",
@@ -205,7 +219,7 @@
   },
   {
    "nome": "Gradoli",
-   "oggi": 17,
+   "oggi": 0,
    "paese": "gradoli",
    "punti": 17,
    "giocatori": 1
@@ -232,31 +246,28 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-25",
+ "giorno": "2026-12-26",
  "nocchia": null,
  "silenti": [
-  "Fabrica di Roma",
-  "Caprarola",
   "Carbognano",
+  "Caprarola",
   "Viterbo",
-  "Soriano nel Cimino",
   "Civita Castellana",
-  "Canepina",
-  "Vetralla",
-  "Vignanello",
+  "Soriano nel Cimino",
   "Bassano Romano",
   "Vallerano",
   "Nepi",
   "Capranica",
   "Corchiano",
   "Fuori Tuscia (ma col cuore qui)",
+  "Sutri",
+  "Gallese",
+  "Orte",
   "Vitorchiano",
   "Bomarzo",
-  "Orte",
-  "Vasanello",
-  "Gallese",
   "Marta",
   "Farnese",
+  "Gradoli",
   "Graffignano",
   "Barbarano Romano",
   "Montefiascone",
@@ -265,5 +276,5 @@
   "Valentano",
   "Vejano"
  ],
- "precedente": "2026-12-24"
+ "precedente": "2026-12-25"
 }
