@@ -51,7 +51,10 @@ def scegli(d, giorno):
     sil = [s for s in sil if not primo or s != primo['nome']]
     fissi = [f for f in fissi if f not in sil and (not primo or f != primo['nome'])]
     j = k // 2
-    nome = sil[(j // 2) % len(sil)] if sil and j % 2 == 0 else fissi[(j // 2) % len(fissi)]   # un giorno chi ha scelto il paese e dorme, un giorno un rivale storico
+    # un giorno chi ha scelto il paese e dorme, un giorno un rivale storico (se una lista è vuota, l'altra)
+    if sil and (j % 2 == 0 or not fissi): nome = sil[(j // 2) % len(sil)]
+    elif fissi: nome = fissi[(j // 2) % len(fissi)]
+    else: nome = (insegue or righe)[0]['nome']
     r = next((x for x in righe if x['nome'] == nome), None) or {'nome': nome, 'punti': 0, 'pos': None}
     return 'dorme', r, primo
 ID = {'Fabrica di Roma': 'fabrica', 'Caprarola': 'caprarola', 'Carbognano': 'carbognano', 'Ronciglione': 'ronciglione', 'Canepina': 'canepina', 'Civita Castellana': 'civita-castellana', 'Soriano nel Cimino': 'soriano', 'Vallerano': 'vallerano', 'Viterbo': 'viterbo', 'Nepi': 'nepi', 'Sutri': 'sutri', 'Vignanello': 'vignanello', 'Corchiano': 'corchiano', 'Bassano Romano': 'bassano-romano', 'Vetralla': 'vetralla', 'Vejano': 'vejano'}

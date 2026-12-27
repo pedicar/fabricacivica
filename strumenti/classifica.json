@@ -2,28 +2,28 @@
  "righe": [
   {
    "nome": "Carbognano",
-   "oggi": 0,
+   "oggi": 49,
    "paese": "carbognano",
-   "punti": 4624,
-   "giocatori": 65
+   "punti": 4673,
+   "giocatori": 68
   },
   {
    "nome": "Fabrica di Roma",
-   "oggi": 60,
+   "oggi": 0,
    "paese": "fabrica",
    "punti": 2759,
    "giocatori": 73
   },
   {
    "nome": "Caprarola",
-   "oggi": 0,
+   "oggi": 35,
    "paese": "caprarola",
-   "punti": 2107,
-   "giocatori": 69
+   "punti": 2142,
+   "giocatori": 71
   },
   {
    "nome": "Ronciglione",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "ronciglione",
    "punti": 1338,
    "giocatori": 51
@@ -37,14 +37,14 @@
   },
   {
    "nome": "Vignanello",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "vignanello",
    "punti": 910,
    "giocatori": 35
   },
   {
    "nome": "Canepina",
-   "oggi": 90,
+   "oggi": 0,
    "paese": "canepina",
    "punti": 907,
    "giocatori": 30
@@ -65,7 +65,7 @@
   },
   {
    "nome": "Vetralla",
-   "oggi": 8,
+   "oggi": 0,
    "paese": "vetralla",
    "punti": 507,
    "giocatori": 18
@@ -128,7 +128,7 @@
   },
   {
    "nome": "Vasanello",
-   "oggi": 19,
+   "oggi": 0,
    "paese": "vasanello",
    "punti": 169,
    "giocatori": 3
@@ -184,7 +184,7 @@
   },
   {
    "nome": "San Lorenzo Nuovo",
-   "oggi": 58,
+   "oggi": 0,
    "paese": "san-lorenzo-nuovo",
    "punti": 58,
    "giocatori": 2
@@ -205,7 +205,7 @@
   },
   {
    "nome": "Latera",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "latera",
    "punti": 30,
    "giocatori": 1
@@ -246,35 +246,39 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-26",
+ "giorno": "2026-12-27",
  "nocchia": null,
  "silenti": [
-  "Carbognano",
-  "Caprarola",
+  "Fabrica di Roma",
+  "Ronciglione",
   "Viterbo",
-  "Civita Castellana",
   "Soriano nel Cimino",
+  "Civita Castellana",
+  "Canepina",
+  "Vetralla",
+  "Vignanello",
   "Bassano Romano",
   "Vallerano",
   "Nepi",
-  "Capranica",
   "Corchiano",
+  "Capranica",
   "Fuori Tuscia (ma col cuore qui)",
   "Sutri",
-  "Gallese",
-  "Orte",
-  "Vitorchiano",
   "Bomarzo",
-  "Marta",
+  "Gallese",
+  "Vitorchiano",
+  "Orte",
+  "Vasanello",
+  "Monterosi",
   "Farnese",
   "Gradoli",
   "Graffignano",
-  "Barbarano Romano",
+  "Marta",
   "Montefiascone",
-  "Monterosi",
+  "Barbarano Romano",
   "Oriolo Romano",
   "Valentano",
   "Vejano"
  ],
- "precedente": "2026-12-25"
+ "precedente": "2026-12-26"
 }
