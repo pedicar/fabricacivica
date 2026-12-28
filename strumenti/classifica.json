@@ -2,31 +2,31 @@
  "righe": [
   {
    "nome": "Carbognano",
-   "oggi": 49,
+   "oggi": 0,
    "paese": "carbognano",
    "punti": 4673,
    "giocatori": 68
   },
   {
    "nome": "Fabrica di Roma",
-   "oggi": 0,
+   "oggi": 30,
    "paese": "fabrica",
-   "punti": 2759,
+   "punti": 2789,
    "giocatori": 73
   },
   {
    "nome": "Caprarola",
-   "oggi": 35,
+   "oggi": 28,
    "paese": "caprarola",
-   "punti": 2142,
-   "giocatori": 71
+   "punti": 2170,
+   "giocatori": 72
   },
   {
    "nome": "Ronciglione",
-   "oggi": 0,
+   "oggi": 60,
    "paese": "ronciglione",
-   "punti": 1338,
-   "giocatori": 51
+   "punti": 1398,
+   "giocatori": 53
   },
   {
    "nome": "Soriano nel Cimino",
@@ -36,18 +36,18 @@
    "giocatori": 14
   },
   {
+   "nome": "Canepina",
+   "oggi": 60,
+   "paese": "canepina",
+   "punti": 967,
+   "giocatori": 32
+  },
+  {
    "nome": "Vignanello",
    "oggi": 0,
    "paese": "vignanello",
    "punti": 910,
    "giocatori": 35
-  },
-  {
-   "nome": "Canepina",
-   "oggi": 0,
-   "paese": "canepina",
-   "punti": 907,
-   "giocatori": 30
   },
   {
    "nome": "Viterbo",
@@ -72,10 +72,10 @@
   },
   {
    "nome": "Civita Castellana",
-   "oggi": 0,
+   "oggi": 30,
    "paese": "civita-castellana",
-   "punti": 475,
-   "giocatori": 16
+   "punti": 505,
+   "giocatori": 17
   },
   {
    "nome": "Sutri",
@@ -163,10 +163,10 @@
   },
   {
    "nome": "Orte",
-   "oggi": 0,
+   "oggi": 3,
    "paese": "orte",
-   "punti": 65,
-   "giocatori": 3
+   "punti": 68,
+   "giocatori": 4
   },
   {
    "nome": "Vitorchiano",
@@ -246,28 +246,24 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-27",
+ "giorno": "2026-12-28",
  "nocchia": null,
  "silenti": [
-  "Fabrica di Roma",
-  "Ronciglione",
+  "Carbognano",
   "Viterbo",
   "Soriano nel Cimino",
-  "Civita Castellana",
-  "Canepina",
   "Vetralla",
   "Vignanello",
+  "Nepi",
   "Bassano Romano",
   "Vallerano",
-  "Nepi",
-  "Corchiano",
   "Capranica",
+  "Corchiano",
   "Fuori Tuscia (ma col cuore qui)",
   "Sutri",
-  "Bomarzo",
-  "Gallese",
   "Vitorchiano",
-  "Orte",
+  "Gallese",
+  "Bomarzo",
   "Vasanello",
   "Monterosi",
   "Farnese",
@@ -280,5 +276,5 @@
   "Valentano",
   "Vejano"
  ],
- "precedente": "2026-12-26"
+ "precedente": "2026-12-27"
 }
