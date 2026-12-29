@@ -11,33 +11,33 @@
    "nome": "Fabrica di Roma",
    "oggi": 30,
    "paese": "fabrica",
-   "punti": 2789,
+   "punti": 2819,
    "giocatori": 73
   },
   {
    "nome": "Caprarola",
-   "oggi": 28,
+   "oggi": 0,
    "paese": "caprarola",
    "punti": 2170,
    "giocatori": 72
   },
   {
    "nome": "Ronciglione",
-   "oggi": 60,
+   "oggi": 0,
    "paese": "ronciglione",
    "punti": 1398,
    "giocatori": 53
   },
   {
    "nome": "Soriano nel Cimino",
-   "oggi": 0,
+   "oggi": 30,
    "paese": "soriano",
-   "punti": 1027,
+   "punti": 1057,
    "giocatori": 14
   },
   {
    "nome": "Canepina",
-   "oggi": 60,
+   "oggi": 0,
    "paese": "canepina",
    "punti": 967,
    "giocatori": 32
@@ -72,7 +72,7 @@
   },
   {
    "nome": "Civita Castellana",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "civita-castellana",
    "punti": 505,
    "giocatori": 17
@@ -86,10 +86,10 @@
   },
   {
    "nome": "Nepi",
-   "oggi": 0,
+   "oggi": 30,
    "paese": "nepi",
-   "punti": 275,
-   "giocatori": 9
+   "punti": 305,
+   "giocatori": 10
   },
   {
    "nome": "Bassano Romano",
@@ -163,7 +163,7 @@
   },
   {
    "nome": "Orte",
-   "oggi": 3,
+   "oggi": 0,
    "paese": "orte",
    "punti": 68,
    "giocatori": 4
@@ -190,18 +190,18 @@
    "giocatori": 2
   },
   {
+   "nome": "Oriolo Romano",
+   "oggi": 16,
+   "paese": "oriolo",
+   "punti": 46,
+   "giocatori": 2
+  },
+  {
    "nome": "Vejano",
    "oggi": 0,
    "paese": "vejano",
    "punti": 46,
    "giocatori": 2
-  },
-  {
-   "nome": "Oriolo Romano",
-   "oggi": 0,
-   "paese": "oriolo",
-   "punti": 30,
-   "giocatori": 1
   },
   {
    "nome": "Latera",
@@ -246,35 +246,37 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-28",
- "nocchia": null,
+ "giorno": "2026-12-29",
+ "nocchia": "Soriano nel Cimino",
  "silenti": [
+  "Caprarola",
   "Carbognano",
+  "Ronciglione",
   "Viterbo",
-  "Soriano nel Cimino",
+  "Civita Castellana",
+  "Canepina",
   "Vetralla",
   "Vignanello",
-  "Nepi",
   "Bassano Romano",
   "Vallerano",
   "Capranica",
   "Corchiano",
   "Fuori Tuscia (ma col cuore qui)",
   "Sutri",
+  "Bomarzo",
   "Vitorchiano",
   "Gallese",
-  "Bomarzo",
+  "Orte",
   "Vasanello",
-  "Monterosi",
+  "Marta",
   "Farnese",
   "Gradoli",
   "Graffignano",
-  "Marta",
-  "Montefiascone",
   "Barbarano Romano",
-  "Oriolo Romano",
+  "Montefiascone",
+  "Monterosi",
   "Valentano",
   "Vejano"
  ],
- "precedente": "2026-12-27"
+ "precedente": "2026-12-28"
 }
