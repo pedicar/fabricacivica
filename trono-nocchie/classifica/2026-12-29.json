@@ -1,0 +1,282 @@
+{
+ "righe": [
+  {
+   "nome": "Carbognano",
+   "oggi": 0,
+   "paese": "carbognano",
+   "punti": 4673,
+   "giocatori": 68
+  },
+  {
+   "nome": "Fabrica di Roma",
+   "oggi": 30,
+   "paese": "fabrica",
+   "punti": 2819,
+   "giocatori": 73
+  },
+  {
+   "nome": "Caprarola",
+   "oggi": 0,
+   "paese": "caprarola",
+   "punti": 2170,
+   "giocatori": 72
+  },
+  {
+   "nome": "Ronciglione",
+   "oggi": 0,
+   "paese": "ronciglione",
+   "punti": 1398,
+   "giocatori": 53
+  },
+  {
+   "nome": "Soriano nel Cimino",
+   "oggi": 30,
+   "paese": "soriano",
+   "punti": 1057,
+   "giocatori": 14
+  },
+  {
+   "nome": "Canepina",
+   "oggi": 0,
+   "paese": "canepina",
+   "punti": 967,
+   "giocatori": 32
+  },
+  {
+   "nome": "Vignanello",
+   "oggi": 0,
+   "paese": "vignanello",
+   "punti": 910,
+   "giocatori": 35
+  },
+  {
+   "nome": "Viterbo",
+   "oggi": 0,
+   "paese": "viterbo",
+   "punti": 721,
+   "giocatori": 33
+  },
+  {
+   "nome": "Vallerano",
+   "oggi": 0,
+   "paese": "vallerano",
+   "punti": 527,
+   "giocatori": 22
+  },
+  {
+   "nome": "Vetralla",
+   "oggi": 0,
+   "paese": "vetralla",
+   "punti": 507,
+   "giocatori": 18
+  },
+  {
+   "nome": "Civita Castellana",
+   "oggi": 0,
+   "paese": "civita-castellana",
+   "punti": 505,
+   "giocatori": 17
+  },
+  {
+   "nome": "Sutri",
+   "oggi": 0,
+   "paese": "sutri",
+   "punti": 343,
+   "giocatori": 13
+  },
+  {
+   "nome": "Nepi",
+   "oggi": 30,
+   "paese": "nepi",
+   "punti": 305,
+   "giocatori": 10
+  },
+  {
+   "nome": "Bassano Romano",
+   "oggi": 0,
+   "paese": "bassano-romano",
+   "punti": 269,
+   "giocatori": 12
+  },
+  {
+   "nome": "Fuori Tuscia (ma col cuore qui)",
+   "oggi": 0,
+   "paese": "fuori",
+   "punti": 240,
+   "giocatori": 11
+  },
+  {
+   "nome": "Marta",
+   "oggi": 0,
+   "paese": "marta",
+   "punti": 199,
+   "giocatori": 7
+  },
+  {
+   "nome": "Corchiano",
+   "oggi": 0,
+   "paese": "corchiano",
+   "punti": 181,
+   "giocatori": 9
+  },
+  {
+   "nome": "Capranica",
+   "oggi": 0,
+   "paese": "capranica",
+   "punti": 181,
+   "giocatori": 8
+  },
+  {
+   "nome": "Vasanello",
+   "oggi": 0,
+   "paese": "vasanello",
+   "punti": 169,
+   "giocatori": 3
+  },
+  {
+   "nome": "Castel Sant'Elia",
+   "oggi": 0,
+   "paese": "castel-santelia",
+   "punti": 100,
+   "giocatori": 4
+  },
+  {
+   "nome": "Montefiascone",
+   "oggi": 0,
+   "paese": "montefiascone",
+   "punti": 91,
+   "giocatori": 3
+  },
+  {
+   "nome": "Bomarzo",
+   "oggi": 0,
+   "paese": "bomarzo",
+   "punti": 75,
+   "giocatori": 3
+  },
+  {
+   "nome": "Gallese",
+   "oggi": 0,
+   "paese": "gallese",
+   "punti": 70,
+   "giocatori": 3
+  },
+  {
+   "nome": "Orte",
+   "oggi": 0,
+   "paese": "orte",
+   "punti": 68,
+   "giocatori": 4
+  },
+  {
+   "nome": "Vitorchiano",
+   "oggi": 0,
+   "paese": "vitorchiano",
+   "punti": 60,
+   "giocatori": 2
+  },
+  {
+   "nome": "Graffignano",
+   "oggi": 0,
+   "paese": "graffignano",
+   "punti": 60,
+   "giocatori": 1
+  },
+  {
+   "nome": "San Lorenzo Nuovo",
+   "oggi": 0,
+   "paese": "san-lorenzo-nuovo",
+   "punti": 58,
+   "giocatori": 2
+  },
+  {
+   "nome": "Oriolo Romano",
+   "oggi": 16,
+   "paese": "oriolo",
+   "punti": 46,
+   "giocatori": 2
+  },
+  {
+   "nome": "Vejano",
+   "oggi": 0,
+   "paese": "vejano",
+   "punti": 46,
+   "giocatori": 2
+  },
+  {
+   "nome": "Latera",
+   "oggi": 0,
+   "paese": "latera",
+   "punti": 30,
+   "giocatori": 1
+  },
+  {
+   "nome": "Monterosi",
+   "oggi": 0,
+   "paese": "monterosi",
+   "punti": 17,
+   "giocatori": 2
+  },
+  {
+   "nome": "Gradoli",
+   "oggi": 0,
+   "paese": "gradoli",
+   "punti": 17,
+   "giocatori": 1
+  },
+  {
+   "nome": "Tuscania",
+   "oggi": 0,
+   "paese": "tuscania",
+   "punti": 14,
+   "giocatori": 1
+  },
+  {
+   "nome": "Farnese",
+   "oggi": 0,
+   "paese": "farnese",
+   "punti": 7,
+   "giocatori": 1
+  },
+  {
+   "nome": "Valentano",
+   "oggi": 0,
+   "paese": "valentano",
+   "punti": 2,
+   "giocatori": 1
+  }
+ ],
+ "giorno": "2026-12-29",
+ "nocchia": "Soriano nel Cimino",
+ "silenti": [
+  "Caprarola",
+  "Carbognano",
+  "Ronciglione",
+  "Viterbo",
+  "Civita Castellana",
+  "Canepina",
+  "Vetralla",
+  "Vignanello",
+  "Bassano Romano",
+  "Vallerano",
+  "Capranica",
+  "Corchiano",
+  "Fuori Tuscia (ma col cuore qui)",
+  "Sutri",
+  "Bomarzo",
+  "Vitorchiano",
+  "Gallese",
+  "Orte",
+  "Vasanello",
+  "Marta",
+  "Farnese",
+  "Gradoli",
+  "Graffignano",
+  "Barbarano Romano",
+  "Montefiascone",
+  "Monterosi",
+  "Valentano",
+  "Vejano"
+ ],
+ "precedente": "2026-12-28"
+}
