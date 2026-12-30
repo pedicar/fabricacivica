@@ -1,25 +1,25 @@
 {
  "t:podere": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-1": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-3": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
@@ -33,25 +33,25 @@
  ],
  "t:g-fabrica-5": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 1200,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1800,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-6": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-7": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
@@ -89,9 +89,9 @@
  ],
  "t:g-falerii-9": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -169,49 +169,49 @@
  ],
  "t:g-fabrica-10": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-11": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 150,
+   "nome": "Ronciglione",
+   "paese": "ronciglione",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-12": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-13": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-14": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 1200,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1800,
    "giocatori": 1
   }
  ],
  "t:g-fabrica-15": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
@@ -233,9 +233,9 @@
  ],
  "t:g-falerii-12": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -257,9 +257,9 @@
  ],
  "t:g-falerii-17": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
@@ -289,17 +289,17 @@
  ],
  "t:g-falerii-22": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:g-falerii-23": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -313,25 +313,25 @@
  ],
  "t:g-falerii-26": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-falerii-27": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 530,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 800,
    "giocatori": 1
   }
  ],
  "t:g-falerii-28": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -377,9 +377,9 @@
  ],
  "t:g-falerii-58": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
@@ -553,65 +553,65 @@
  ],
  "t:g-caprarola-27": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Capranica",
+   "paese": "capranica",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-1": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-3": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-4": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-5": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-6": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-7": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 1200,
    "giocatori": 1
   }
  ],
  "t:g-carbognano-8": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -649,9 +649,9 @@
  ],
  "t:g-carbognano-13": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -721,17 +721,17 @@
  ],
  "t:noccioleto-vicino": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Ronciglione",
+   "paese": "ronciglione",
+   "punti": 530,
    "giocatori": 1
   }
  ],
  "t:noccioleto-falerii": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 350,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ],
@@ -753,9 +753,9 @@
  ],
  "t:noccioleto-caprarola": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 100,
+   "nome": "Capranica",
+   "paese": "capranica",
+   "punti": 150,
    "giocatori": 1
   }
  ],
@@ -777,9 +777,9 @@
  ],
  "t:noccioleto-strada-bianca": [
   {
-   "nome": "Fabrica di Roma",
-   "paese": "fabrica",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 530,
    "giocatori": 1
   }
  ]

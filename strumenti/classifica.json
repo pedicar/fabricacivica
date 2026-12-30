@@ -9,7 +9,7 @@
   },
   {
    "nome": "Fabrica di Roma",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "fabrica",
    "punti": 2819,
    "giocatori": 73
@@ -23,14 +23,14 @@
   },
   {
    "nome": "Ronciglione",
-   "oggi": 0,
+   "oggi": 30,
    "paese": "ronciglione",
-   "punti": 1398,
-   "giocatori": 53
+   "punti": 1428,
+   "giocatori": 54
   },
   {
    "nome": "Soriano nel Cimino",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "soriano",
    "punti": 1057,
    "giocatori": 14
@@ -86,7 +86,7 @@
   },
   {
    "nome": "Nepi",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "nepi",
    "punti": 305,
    "giocatori": 10
@@ -106,6 +106,13 @@
    "giocatori": 11
   },
   {
+   "nome": "Capranica",
+   "oggi": 30,
+   "paese": "capranica",
+   "punti": 211,
+   "giocatori": 9
+  },
+  {
    "nome": "Marta",
    "oggi": 0,
    "paese": "marta",
@@ -118,13 +125,6 @@
    "paese": "corchiano",
    "punti": 181,
    "giocatori": 9
-  },
-  {
-   "nome": "Capranica",
-   "oggi": 0,
-   "paese": "capranica",
-   "punti": 181,
-   "giocatori": 8
   },
   {
    "nome": "Vasanello",
@@ -191,7 +191,7 @@
   },
   {
    "nome": "Oriolo Romano",
-   "oggi": 16,
+   "oggi": 0,
    "paese": "oriolo",
    "punti": 46,
    "giocatori": 2
@@ -246,37 +246,39 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-29",
- "nocchia": "Soriano nel Cimino",
+ "giorno": "2026-12-30",
+ "nocchia": null,
  "silenti": [
+  "Fabrica di Roma",
   "Caprarola",
   "Carbognano",
-  "Ronciglione",
   "Viterbo",
   "Civita Castellana",
+  "Soriano nel Cimino",
   "Canepina",
-  "Vetralla",
   "Vignanello",
+  "Vetralla",
+  "Nepi",
   "Bassano Romano",
   "Vallerano",
-  "Capranica",
   "Corchiano",
   "Fuori Tuscia (ma col cuore qui)",
   "Sutri",
   "Bomarzo",
-  "Vitorchiano",
   "Gallese",
-  "Orte",
+  "Vitorchiano",
   "Vasanello",
-  "Marta",
+  "Orte",
+  "Montefiascone",
   "Farnese",
   "Gradoli",
   "Graffignano",
+  "Marta",
   "Barbarano Romano",
-  "Montefiascone",
   "Monterosi",
+  "Oriolo Romano",
   "Valentano",
   "Vejano"
  ],
- "precedente": "2026-12-28"
+ "precedente": "2026-12-29"
 }
