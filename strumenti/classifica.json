@@ -23,7 +23,7 @@
   },
   {
    "nome": "Ronciglione",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "ronciglione",
    "punti": 1428,
    "giocatori": 54
@@ -107,7 +107,7 @@
   },
   {
    "nome": "Capranica",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "capranica",
    "punti": 211,
    "giocatori": 9
@@ -190,13 +190,6 @@
    "giocatori": 2
   },
   {
-   "nome": "Oriolo Romano",
-   "oggi": 0,
-   "paese": "oriolo",
-   "punti": 46,
-   "giocatori": 2
-  },
-  {
    "nome": "Vejano",
    "oggi": 0,
    "paese": "vejano",
@@ -204,9 +197,23 @@
    "giocatori": 2
   },
   {
+   "nome": "Oriolo Romano",
+   "oggi": 0,
+   "paese": "oriolo",
+   "punti": 46,
+   "giocatori": 2
+  },
+  {
    "nome": "Latera",
    "oggi": 0,
    "paese": "latera",
+   "punti": 30,
+   "giocatori": 1
+  },
+  {
+   "nome": "Blera",
+   "oggi": 30,
+   "paese": "blera",
    "punti": 30,
    "giocatori": 1
   },
@@ -246,29 +253,31 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-30",
+ "giorno": "2026-12-31",
  "nocchia": null,
  "silenti": [
   "Fabrica di Roma",
   "Caprarola",
+  "Ronciglione",
   "Carbognano",
   "Viterbo",
-  "Civita Castellana",
   "Soriano nel Cimino",
+  "Civita Castellana",
   "Canepina",
-  "Vignanello",
   "Vetralla",
-  "Nepi",
+  "Capranica",
+  "Vignanello",
   "Bassano Romano",
   "Vallerano",
+  "Nepi",
   "Corchiano",
-  "Fuori Tuscia (ma col cuore qui)",
   "Sutri",
-  "Bomarzo",
+  "Fuori Tuscia (ma col cuore qui)",
   "Gallese",
-  "Vitorchiano",
   "Vasanello",
+  "Bomarzo",
   "Orte",
+  "Vitorchiano",
   "Montefiascone",
   "Farnese",
   "Gradoli",
@@ -280,5 +289,5 @@
   "Valentano",
   "Vejano"
  ],
- "precedente": "2026-12-29"
+ "precedente": "2026-12-30"
 }
