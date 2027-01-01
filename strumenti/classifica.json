@@ -128,9 +128,9 @@
   },
   {
    "nome": "Vasanello",
-   "oggi": 0,
+   "oggi": 4,
    "paese": "vasanello",
-   "punti": 169,
+   "punti": 173,
    "giocatori": 3
   },
   {
@@ -212,7 +212,7 @@
   },
   {
    "nome": "Blera",
-   "oggi": 30,
+   "oggi": 0,
    "paese": "blera",
    "punti": 30,
    "giocatori": 1
@@ -253,41 +253,41 @@
    "giocatori": 1
   }
  ],
- "giorno": "2026-12-31",
+ "giorno": "2027-01-01",
  "nocchia": null,
  "silenti": [
   "Fabrica di Roma",
   "Caprarola",
-  "Ronciglione",
   "Carbognano",
+  "Ronciglione",
   "Viterbo",
   "Soriano nel Cimino",
   "Civita Castellana",
   "Canepina",
-  "Vetralla",
   "Capranica",
+  "Vetralla",
   "Vignanello",
   "Bassano Romano",
   "Vallerano",
   "Nepi",
   "Corchiano",
-  "Sutri",
   "Fuori Tuscia (ma col cuore qui)",
-  "Gallese",
-  "Vasanello",
-  "Bomarzo",
-  "Orte",
+  "Sutri",
   "Vitorchiano",
-  "Montefiascone",
+  "Orte",
+  "Gallese",
+  "Bomarzo",
+  "Marta",
+  "Blera",
   "Farnese",
   "Gradoli",
   "Graffignano",
-  "Marta",
   "Barbarano Romano",
+  "Montefiascone",
   "Monterosi",
   "Oriolo Romano",
   "Valentano",
   "Vejano"
  ],
- "precedente": "2026-12-30"
+ "precedente": "2026-12-31"
 }

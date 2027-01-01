@@ -1,9 +1,17 @@
 {
  "t:podere": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 1800,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 2700,
+   "giocatori": 1
+  }
+ ],
+ "t:g-lago-13": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
    "giocatori": 1
   }
  ],
@@ -97,65 +105,65 @@
  ],
  "t:g-viterbo-1": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-2": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-3": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-4": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-5": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-6": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-7": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-8": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -449,73 +457,73 @@
  ],
  "t:g-viterbo-18": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-viterbo-20": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-1": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-2": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-3": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-6": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 230,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 350,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-8": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-9": [
   {
-   "nome": "Ronciglione",
-   "paese": "ronciglione",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
  "t:g-caprarola-13": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
@@ -564,6 +572,78 @@
    "nome": "Capranica",
    "paese": "capranica",
    "punti": 230,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-28": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-29": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-30": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-34": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-35": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-36": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-38": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-39": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-caprarola-40": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 150,
    "giocatori": 1
   }
  ],
@@ -691,6 +771,14 @@
   {
    "nome": "Soriano nel Cimino",
    "paese": "soriano",
+   "punti": 150,
+   "giocatori": 1
+  }
+ ],
+ "t:g-pantanacce-20": [
+  {
+   "nome": "Carbognano",
+   "paese": "carbognano",
    "punti": 150,
    "giocatori": 1
   }
@@ -849,9 +937,9 @@
  ],
  "t:castagneto-cimino": [
   {
-   "nome": "Soriano nel Cimino",
-   "paese": "soriano",
-   "punti": 150,
+   "nome": "Carbognano",
+   "paese": "carbognano",
+   "punti": 230,
    "giocatori": 1
   }
  ],
